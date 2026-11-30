@@ -1,10 +1,10 @@
 # Coverage
 
-Updated 2026-11-30T14:26:10.044671+00:00
+Updated 2026-11-30T15:38:55.732650+00:00
 
-147 of 304 companies have a job feed the radar checks every run.
+148 of 304 companies have a job feed the radar checks every run.
 
-## No public feed found (157)
+## No public feed found (156)
 
 These need a pinned feed in companies.txt or are covered by Claude's daily check.
 
@@ -77,7 +77,6 @@ These need a pinned feed in companies.txt or are covered by Claude's daily check
 - Level Nine
 - Lilium
 - Linearity
-- LinkedIn
 - Lookiero Outfittery Group
 - Lufthansa Innovation Hub
 - Mercedes Pay
