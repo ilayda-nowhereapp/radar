@@ -1,10 +1,10 @@
 # Coverage
 
-Updated 2026-11-30T16:57:03.501711+00:00
+Updated 2026-11-30T18:02:07.631041+00:00
 
-148 of 304 companies have a job feed the radar checks every run.
+149 of 311 companies have a job feed the radar checks every run.
 
-## No public feed found (156)
+## No public feed found (162)
 
 These need a pinned feed in companies.txt or are covered by Claude's daily check.
 
@@ -16,10 +16,12 @@ These need a pinned feed in companies.txt or are covered by Claude's daily check
 - Alldus
 - Alphin
 - Amara
+- Arken Labs
 - Arvato Financial Services
 - Ascléa
 - Aviv
 - Barclays Corporate & Investment Bank
+- Bees & Bears
 - Berlin Brands Group
 - Candis
 - Cellbricks
@@ -32,6 +34,7 @@ These need a pinned feed in companies.txt or are covered by Claude's daily check
 - Deutsche Sanierungsberatung
 - Diligent AI
 - Dr. Vivien Karl
+- Elbic
 - Elephant Company
 - Elopage
 - Enter
@@ -79,6 +82,7 @@ These need a pinned feed in companies.txt or are covered by Claude's daily check
 - Linearity
 - Lookiero Outfittery Group
 - Lufthansa Innovation Hub
+- Media Pioneer
 - Mercedes Pay
 - Mews
 - Midas
@@ -152,8 +156,10 @@ These need a pinned feed in companies.txt or are covered by Claude's daily check
 - Zalando
 - Zelara
 - Zell
+- ankerkern
 - atlea
 - enclaive
+- eventfirst
 - finperks
 - hellomed
 - metiundo
