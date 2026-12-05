@@ -4,7 +4,7 @@
  },
  "AIRMO": {
   "ats": "personio",
-  "checked": "2026-12-05T10:27:01.622114+00:00",
+  "checked": "2026-12-05T11:25:50.360244+00:00",
   "pinned": true,
   "slug": "airmo"
  },
@@ -18,7 +18,7 @@
  },
  "Adyen": {
   "ats": "greenhouse",
-  "checked": "2026-12-05T10:27:01.616968+00:00",
+  "checked": "2026-12-05T11:25:50.353444+00:00",
   "pinned": true,
   "slug": "adyen"
  },
@@ -106,7 +106,7 @@
  },
  "Auto1": {
   "ats": "smartrecruiters",
-  "checked": "2026-12-05T10:27:01.617520+00:00",
+  "checked": "2026-12-05T11:25:50.354081+00:00",
   "pinned": true,
   "slug": "Auto1"
  },
@@ -164,7 +164,7 @@
  },
  "Blocks": {
   "ats": "teamtailor",
-  "checked": "2026-12-05T10:27:01.622127+00:00",
+  "checked": "2026-12-05T11:25:50.360271+00:00",
   "pinned": true,
   "slug": "blocks"
  },
@@ -201,7 +201,7 @@
  },
  "Checkout.com": {
   "ats": "greenhouse",
-  "checked": "2026-12-05T10:27:01.618611+00:00",
+  "checked": "2026-12-05T11:25:50.355059+00:00",
   "pinned": true,
   "slug": "checkoutcom"
  },
@@ -228,7 +228,7 @@
  },
  "Cognee": {
   "ats": "workable",
-  "checked": "2026-12-05T10:27:01.622118+00:00",
+  "checked": "2026-12-05T11:25:50.360253+00:00",
   "pinned": true,
   "slug": "topoteretes-ug-haftungsbeschrankt"
  },
@@ -240,7 +240,7 @@
  },
  "Contentful": {
   "ats": "greenhouse",
-  "checked": "2026-12-05T10:27:01.618791+00:00",
+  "checked": "2026-12-05T11:25:50.355279+00:00",
   "pinned": true,
   "slug": "contentful"
  },
@@ -277,7 +277,7 @@
  },
  "Delivery Hero": {
   "ats": "smartrecruiters",
-  "checked": "2026-12-05T10:27:01.619007+00:00",
+  "checked": "2026-12-05T11:25:50.355702+00:00",
   "pinned": true,
   "slug": "DeliveryHero"
  },
@@ -299,7 +299,7 @@
  },
  "DoorDash": {
   "ats": "greenhouse",
-  "checked": "2026-12-05T10:27:01.619187+00:00",
+  "checked": "2026-12-05T11:25:50.355911+00:00",
   "pinned": true,
   "slug": "doordashusa"
  },
@@ -313,7 +313,7 @@
  },
  "Duolingo": {
   "ats": "greenhouse",
-  "checked": "2026-12-05T10:27:01.619363+00:00",
+  "checked": "2026-12-05T11:25:50.355937+00:00",
   "pinned": true,
   "slug": "duolingo"
  },
@@ -351,13 +351,13 @@
  },
  "Finmid": {
   "ats": "ashby",
-  "checked": "2026-12-05T10:27:01.622038+00:00",
+  "checked": "2026-12-05T11:25:50.360102+00:00",
   "pinned": true,
   "slug": "finmid.com"
  },
  "Flagright": {
   "ats": "ashby",
-  "checked": "2026-12-05T10:27:01.622043+00:00",
+  "checked": "2026-12-05T11:25:50.360110+00:00",
   "pinned": true,
   "slug": "flagright.com"
  },
@@ -404,7 +404,7 @@
  },
  "GetYourGuide": {
   "ats": "greenhouse",
-  "checked": "2026-12-05T10:27:01.621701+00:00",
+  "checked": "2026-12-05T11:25:50.358713+00:00",
   "pinned": true,
   "slug": "getyourguide"
  },
@@ -435,7 +435,7 @@
  },
  "HelloFresh": {
   "ats": "greenhouse",
-  "checked": "2026-12-05T10:27:01.621717+00:00",
+  "checked": "2026-12-05T11:25:50.358729+00:00",
   "pinned": true,
   "slug": "hellofresh"
  },
@@ -489,13 +489,13 @@
  },
  "Integral": {
   "ats": "ashby",
-  "checked": "2026-12-05T10:27:01.622056+00:00",
+  "checked": "2026-12-05T11:25:50.360133+00:00",
   "pinned": true,
   "slug": "integral-de"
  },
  "JD.com": {
   "ats": "greenhouse",
-  "checked": "2026-12-05T10:27:01.621726+00:00",
+  "checked": "2026-12-05T11:25:50.358737+00:00",
   "pinned": true,
   "slug": "jdcom"
  },
@@ -557,7 +557,7 @@
  },
  "Kuro": {
   "ats": "ashby",
-  "checked": "2026-12-05T10:27:01.622059+00:00",
+  "checked": "2026-12-05T11:25:50.360140+00:00",
   "pinned": true,
   "slug": "kuro"
  },
@@ -588,11 +588,13 @@
   "checked": "2026-12-01T21:27:25.054869+00:00"
  },
  "LinkedIn": {
-  "checked": "1970-01-01T00:00:00+00:00"
+  "ats": "lever",
+  "checked": "2026-12-05T11:25:50.773027+00:00",
+  "slug": "linkedin"
  },
  "LiveEO": {
   "ats": "personio",
-  "checked": "2026-12-05T10:27:01.622099+00:00",
+  "checked": "2026-12-05T11:25:50.360214+00:00",
   "pinned": true,
   "slug": "liveeo-gmbh"
  },
@@ -601,7 +603,7 @@
  },
  "Lovehoney Group": {
   "ats": "lever_eu",
-  "checked": "2026-12-05T10:27:01.621722+00:00",
+  "checked": "2026-12-05T11:25:50.358733+00:00",
   "pinned": true,
   "slug": "lovehoneygroup"
  },
@@ -642,7 +644,7 @@
  },
  "Miro": {
   "ats": "greenhouse",
-  "checked": "2026-12-05T10:27:01.621795+00:00",
+  "checked": "2026-12-05T11:25:50.359671+00:00",
   "pinned": true,
   "slug": "realtimeboardglobal"
  },
@@ -661,13 +663,13 @@
  },
  "Moss": {
   "ats": "ashby",
-  "checked": "2026-12-05T10:27:01.622048+00:00",
+  "checked": "2026-12-05T11:25:50.360118+00:00",
   "pinned": true,
   "slug": "moss"
  },
  "N26": {
   "ats": "greenhouse",
-  "checked": "2026-12-05T10:27:01.621808+00:00",
+  "checked": "2026-12-05T11:25:50.359700+00:00",
   "pinned": true,
   "slug": "n26"
  },
@@ -701,7 +703,7 @@
  },
  "Nomos": {
   "ats": "ashby",
-  "checked": "2026-12-05T10:27:01.622052+00:00",
+  "checked": "2026-12-05T11:25:50.360126+00:00",
   "pinned": true,
   "slug": "nomos"
  },
@@ -713,7 +715,7 @@
  },
  "Noxtua": {
   "ats": "personio",
-  "checked": "2026-12-05T10:27:01.622103+00:00",
+  "checked": "2026-12-05T11:25:50.360222+00:00",
   "pinned": true,
   "slug": "noxtua"
  },
@@ -831,7 +833,7 @@
  },
  "Plato": {
   "ats": "personio",
-  "checked": "2026-12-05T10:27:01.622095+00:00",
+  "checked": "2026-12-05T11:25:50.360206+00:00",
   "pinned": true,
   "slug": "platoapp"
  },
@@ -848,7 +850,7 @@
  },
  "Prior Labs": {
   "ats": "ashby",
-  "checked": "2026-12-05T10:27:01.622064+00:00",
+  "checked": "2026-12-05T11:25:50.360148+00:00",
   "pinned": true,
   "slug": "prior-labs"
  },
@@ -859,7 +861,7 @@
  },
  "Qdrant": {
   "ats": "ashby",
-  "checked": "2026-12-05T10:27:01.622068+00:00",
+  "checked": "2026-12-05T11:25:50.360155+00:00",
   "pinned": true,
   "slug": "qdrant.tech"
  },
@@ -915,7 +917,7 @@
  },
  "SPREAD AI": {
   "ats": "personio",
-  "checked": "2026-12-05T10:27:01.622107+00:00",
+  "checked": "2026-12-05T11:25:50.360229+00:00",
   "pinned": true,
   "slug": "spread-gmbh"
  },
@@ -943,7 +945,7 @@
  },
  "Seven Education": {
   "ats": "personio",
-  "checked": "2026-12-05T10:27:01.622110+00:00",
+  "checked": "2026-12-05T11:25:50.360236+00:00",
   "pinned": true,
   "slug": "7education"
  },
@@ -952,7 +954,7 @@
  },
  "Smartly.io": {
   "ats": "greenhouse",
-  "checked": "2026-12-05T10:27:01.621879+00:00",
+  "checked": "2026-12-05T11:25:50.359840+00:00",
   "pinned": true,
   "slug": "smartlyio"
  },
@@ -986,7 +988,7 @@
  },
  "Spotify": {
   "ats": "lever",
-  "checked": "2026-12-05T10:27:01.621906+00:00",
+  "checked": "2026-12-05T11:25:50.359897+00:00",
   "pinned": true,
   "slug": "spotify"
  },
@@ -1008,7 +1010,7 @@
  },
  "Stripe": {
   "ats": "greenhouse",
-  "checked": "2026-12-05T10:27:01.621912+00:00",
+  "checked": "2026-12-05T11:25:50.359910+00:00",
   "pinned": true,
   "slug": "stripe"
  },
@@ -1105,7 +1107,7 @@
  },
  "VREY": {
   "ats": "ashby",
-  "checked": "2026-12-05T10:27:01.622072+00:00",
+  "checked": "2026-12-05T11:25:50.360163+00:00",
   "pinned": true,
   "slug": "VREY"
  },
@@ -1150,7 +1152,7 @@
  },
  "YGO": {
   "ats": "ashby",
-  "checked": "2026-12-05T10:27:01.622076+00:00",
+  "checked": "2026-12-05T11:25:50.360170+00:00",
   "pinned": true,
   "slug": "ygo"
  },
@@ -1350,13 +1352,13 @@
  },
  "bunch": {
   "ats": "ashby",
-  "checked": "2026-12-05T10:27:01.622080+00:00",
+  "checked": "2026-12-05T11:25:50.360181+00:00",
   "pinned": true,
   "slug": "bunch"
  },
  "cargo.one": {
   "ats": "ashby",
-  "checked": "2026-12-05T10:27:01.622088+00:00",
+  "checked": "2026-12-05T11:25:50.360190+00:00",
   "pinned": true,
   "slug": "cargo-one"
  },
@@ -1389,7 +1391,7 @@
  },
  "heyData": {
   "ats": "teamtailor",
-  "checked": "2026-12-05T10:27:01.622123+00:00",
+  "checked": "2026-12-05T11:25:50.360263+00:00",
   "pinned": true,
   "slug": "heydata"
  },
@@ -1409,7 +1411,7 @@
  },
  "n8n": {
   "ats": "ashby",
-  "checked": "2026-12-05T10:27:01.622092+00:00",
+  "checked": "2026-12-05T11:25:50.360198+00:00",
   "pinned": true,
   "slug": "n8n"
  },
