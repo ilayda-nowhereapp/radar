@@ -1,10 +1,10 @@
 # Coverage
 
-Updated 2026-12-11T21:44:54.914040+00:00
+Updated 2026-12-12T20:28:45.393928+00:00
 
-150 of 311 companies have a job feed the radar checks every run.
+152 of 317 companies have a job feed the radar checks every run.
 
-## No public feed found (161)
+## No public feed found (165)
 
 These need a pinned feed in companies.txt or are covered by Claude's daily check.
 
@@ -25,6 +25,7 @@ These need a pinned feed in companies.txt or are covered by Claude's daily check
 - Berlin Brands Group
 - Candis
 - Cellbricks
+- Cellbricks Therapeutics
 - Circle Health
 - Clera
 - ComplyDo
@@ -42,6 +43,7 @@ These need a pinned feed in companies.txt or are covered by Claude's daily check
 - Expatrio
 - F13
 - FENKA Robotics
+- Fahrengold
 - Finleap
 - Flocta
 - Focused Energy
@@ -55,6 +57,7 @@ These need a pinned feed in companies.txt or are covered by Claude's daily check
 - Google
 - Gropyus
 - Ground A
+- H.E.A.T. Energie-Software
 - Heycar
 - HomeToGo
 - Honig Games
@@ -121,6 +124,7 @@ These need a pinned feed in companies.txt or are covered by Claude's daily check
 - Seqana
 - Service4Charger
 - Shares.io
+- Sky Spy Space
 - Smava
 - Solarisbank
 - Sophia
