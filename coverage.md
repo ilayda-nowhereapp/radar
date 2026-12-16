@@ -1,16 +1,19 @@
 # Coverage
 
-Updated 2026-12-16T00:57:05.278600+00:00
+Updated 2026-12-16T15:51:32.015351+00:00
 
-153 of 317 companies have a job feed the radar checks every run.
+113 of 317 companies have a job feed the radar checks every run.
 
-## No public feed found (164)
+## No public feed found (204)
 
 These need a pinned feed in companies.txt or are covered by Claude's daily check.
 
 - AERLIN
 - ARC Intelligence
+- Adidas
 - Agent F
+- Agon
+- Airbank
 - Airbus
 - All3
 - Alldus
@@ -20,20 +23,30 @@ These need a pinned feed in companies.txt or are covered by Claude's daily check
 - Arvato Financial Services
 - Ascléa
 - Aviv
+- BASF
+- BP
 - Barclays Corporate & Investment Bank
 - Bees & Bears
 - Berlin Brands Group
+- Blinkist
+- Bolt
+- Boston Consulting Group
 - Candis
 - Cellbricks
 - Cellbricks Therapeutics
 - Circle Health
+- Clark
 - Clera
+- Cobalt
 - ComplyDo
 - Conlio
+- Crown Equipment
 - Cygrid
+- DCS
 - DeepL
 - Deutsche Sanierungsberatung
 - Diligent AI
+- Doodle
 - Dr. Vivien Karl
 - Elbic
 - Elephant Company
@@ -45,9 +58,11 @@ These need a pinned feed in companies.txt or are covered by Claude's daily check
 - FENKA Robotics
 - Fahrengold
 - Finleap
+- Flink
 - Flocta
 - Focused Energy
 - Forto
+- FreightHub
 - Freshflow
 - Fuchs & Eule
 - Fuxam
@@ -61,6 +76,7 @@ These need a pinned feed in companies.txt or are covered by Claude's daily check
 - HomeToGo
 - Honig Games
 - Hot Boys Cry
+- Hugo Boss
 - Hypathos
 - INJU
 - INXM
@@ -68,12 +84,17 @@ These need a pinned feed in companies.txt or are covered by Claude's daily check
 - ImmobilienScout24
 - Immoly
 - Insellar
+- Insha
 - Joy
 - Just 4 Noise
+- Just Eat Takeaway
 - Kalz
+- Kayak
 - King
 - Klar
+- Klarna
 - Klöckner
+- Kontist
 - Kraken Digital Asset Exchange
 - Kyrok
 - Lano
@@ -84,11 +105,17 @@ These need a pinned feed in companies.txt or are covered by Claude's daily check
 - Linearity
 - Lookiero Outfittery Group
 - Lufthansa Innovation Hub
+- MILES
+- MODIFI
 - Media Pioneer
 - Mercedes Pay
+- Meta
 - Mews
+- Microsoft
 - Midas
 - Mister Spex
+- Mondu
+- Nagarro
 - Nanolope
 - Nenna AI
 - Neptune for Kids
@@ -99,25 +126,33 @@ These need a pinned feed in companies.txt or are covered by Claude's daily check
 - Nox Mobility
 - Nuri
 - OYL Foods
+- Oda
 - OllyGarden
 - On
 - OneFootball
+- Onfido
 - Opdo
 - OpenPayd
 - PPRO
 - Pace Race
 - Pacifico Biolab
 - Palma.ai
+- PayPal
+- Payment Genes
+- Penta
 - Phantasma Labs
 - Phase0
 - Planetly
 - Pleo
 - Porelio
+- Publicis Sapient
+- Qonto
 - Rain
-- Ratepay
 - Recare
 - Remi Health
+- SAP
 - SO1
+- Salesforce
 - Scalable Capital
 - Sennder
 - Seqana
@@ -131,12 +166,15 @@ These need a pinned feed in companies.txt or are covered by Claude's daily check
 - SoundCloud
 - Spark Networks
 - Spread AI
+- Stark
 - Stark Defense
 - TODAY / UseToday
 - Tacalyx
 - Tawo
 - Taxfix
+- Tesla
 - Theo
+- Thermosphr
 - Tier Mobility
 - Tokura
 - Tower
@@ -152,6 +190,7 @@ These need a pinned feed in companies.txt or are covered by Claude's daily check
 - WhyBrilliant
 - Wolt
 - World Food Programme
+- YOU(th)
 - Yager Games
 - Yara International
 - Yokoy
@@ -160,6 +199,7 @@ These need a pinned feed in companies.txt or are covered by Claude's daily check
 - Zell
 - ankerkern
 - atlea
+- eBay
 - enclaive
 - eventfirst
 - finperks
