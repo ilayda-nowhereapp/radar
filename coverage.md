@@ -1,10 +1,10 @@
 # Coverage
 
-Updated 2026-12-21T21:29:59.616187+00:00
+Updated 2026-12-22T02:50:42.375329+00:00
 
-154 of 317 companies have a job feed the radar checks every run.
+153 of 317 companies have a job feed the radar checks every run.
 
-## No public feed found (163)
+## No public feed found (164)
 
 These need a pinned feed in companies.txt or are covered by Claude's daily check.
 
@@ -116,6 +116,7 @@ These need a pinned feed in companies.txt or are covered by Claude's daily check
 - Rain
 - Recare
 - Remi Health
+- Revolut
 - SO1
 - Scalable Capital
 - Sennder
