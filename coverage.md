@@ -1,10 +1,10 @@
 # Coverage
 
-Updated 2026-12-22T19:34:57.612442+00:00
+Updated 2026-12-23T00:12:58.384494+00:00
 
-154 of 317 companies have a job feed the radar checks every run.
+153 of 317 companies have a job feed the radar checks every run.
 
-## No public feed found (163)
+## No public feed found (164)
 
 These need a pinned feed in companies.txt or are covered by Claude's daily check.
 
@@ -55,6 +55,7 @@ These need a pinned feed in companies.txt or are covered by Claude's daily check
 - GitButler
 - Glitter Spritz
 - Google
+- Gropyus
 - Ground A
 - H.E.A.T. Energie-Software
 - Heycar
