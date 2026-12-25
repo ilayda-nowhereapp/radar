@@ -4,7 +4,7 @@
  },
  "AIRMO": {
   "ats": "personio",
-  "checked": "2026-12-25T11:58:31.597428+00:00",
+  "checked": "2026-12-25T18:38:31.861372+00:00",
   "pinned": true,
   "slug": "airmo"
  },
@@ -18,7 +18,7 @@
  },
  "Adyen": {
   "ats": "greenhouse",
-  "checked": "2026-12-25T11:58:31.589167+00:00",
+  "checked": "2026-12-25T18:38:31.855649+00:00",
   "pinned": true,
   "slug": "adyen"
  },
@@ -106,7 +106,7 @@
  },
  "Auto1": {
   "ats": "smartrecruiters",
-  "checked": "2026-12-25T11:58:31.589788+00:00",
+  "checked": "2026-12-25T18:38:31.856426+00:00",
   "pinned": true,
   "slug": "Auto1"
  },
@@ -164,7 +164,7 @@
  },
  "Blocks": {
   "ats": "teamtailor",
-  "checked": "2026-12-25T11:58:31.597439+00:00",
+  "checked": "2026-12-25T18:38:31.861383+00:00",
   "pinned": true,
   "slug": "blocks"
  },
@@ -204,7 +204,7 @@
  },
  "Checkout.com": {
   "ats": "greenhouse",
-  "checked": "2026-12-25T11:58:31.590932+00:00",
+  "checked": "2026-12-25T18:38:31.857363+00:00",
   "pinned": true,
   "slug": "checkoutcom"
  },
@@ -231,7 +231,7 @@
  },
  "Cognee": {
   "ats": "workable",
-  "checked": "2026-12-25T11:58:31.597432+00:00",
+  "checked": "2026-12-25T18:38:31.861376+00:00",
   "pinned": true,
   "slug": "topoteretes-ug-haftungsbeschrankt"
  },
@@ -243,7 +243,7 @@
  },
  "Contentful": {
   "ats": "greenhouse",
-  "checked": "2026-12-25T11:58:31.591156+00:00",
+  "checked": "2026-12-25T18:38:31.857544+00:00",
   "pinned": true,
   "slug": "contentful"
  },
@@ -280,7 +280,7 @@
  },
  "Delivery Hero": {
   "ats": "smartrecruiters",
-  "checked": "2026-12-25T11:58:31.592344+00:00",
+  "checked": "2026-12-25T18:38:31.857755+00:00",
   "pinned": true,
   "slug": "DeliveryHero"
  },
@@ -302,12 +302,15 @@
  },
  "DoorDash": {
   "ats": "greenhouse",
-  "checked": "2026-12-25T11:58:31.592728+00:00",
+  "checked": "2026-12-25T18:38:31.857963+00:00",
   "pinned": true,
   "slug": "doordashusa"
  },
  "Dr. Vivien Karl": {
   "checked": "2026-12-23T19:15:07.518297+00:00"
+ },
+ "Dunetrace": {
+  "checked": "2026-12-25T18:38:36.230802+00:00"
  },
  "Dunnhumby": {
   "ats": "greenhouse",
@@ -316,7 +319,7 @@
  },
  "Duolingo": {
   "ats": "greenhouse",
-  "checked": "2026-12-25T11:58:31.592917+00:00",
+  "checked": "2026-12-25T18:38:31.858142+00:00",
   "pinned": true,
   "slug": "duolingo"
  },
@@ -357,13 +360,13 @@
  },
  "Finmid": {
   "ats": "ashby",
-  "checked": "2026-12-25T11:58:31.597356+00:00",
+  "checked": "2026-12-25T18:38:31.861299+00:00",
   "pinned": true,
   "slug": "finmid.com"
  },
  "Flagright": {
   "ats": "ashby",
-  "checked": "2026-12-25T11:58:31.597361+00:00",
+  "checked": "2026-12-25T18:38:31.861303+00:00",
   "pinned": true,
   "slug": "flagright.com"
  },
@@ -410,7 +413,7 @@
  },
  "GetYourGuide": {
   "ats": "greenhouse",
-  "checked": "2026-12-25T11:58:31.597028+00:00",
+  "checked": "2026-12-25T18:38:31.860986+00:00",
   "pinned": true,
   "slug": "getyourguide"
  },
@@ -448,7 +451,7 @@
  },
  "HelloFresh": {
   "ats": "greenhouse",
-  "checked": "2026-12-25T11:58:31.597041+00:00",
+  "checked": "2026-12-25T18:38:31.860999+00:00",
   "pinned": true,
   "slug": "hellofresh"
  },
@@ -502,13 +505,13 @@
  },
  "Integral": {
   "ats": "ashby",
-  "checked": "2026-12-25T11:58:31.597372+00:00",
+  "checked": "2026-12-25T18:38:31.861315+00:00",
   "pinned": true,
   "slug": "integral-de"
  },
  "JD.com": {
   "ats": "greenhouse",
-  "checked": "2026-12-25T11:58:31.597050+00:00",
+  "checked": "2026-12-25T18:38:31.861009+00:00",
   "pinned": true,
   "slug": "jdcom"
  },
@@ -570,7 +573,7 @@
  },
  "Kuro": {
   "ats": "ashby",
-  "checked": "2026-12-25T11:58:31.597380+00:00",
+  "checked": "2026-12-25T18:38:31.861318+00:00",
   "pinned": true,
   "slug": "kuro"
  },
@@ -601,13 +604,11 @@
   "checked": "2026-12-23T19:14:33.606712+00:00"
  },
  "LinkedIn": {
-  "ats": "lever",
-  "checked": "2026-12-05T11:25:50.773027+00:00",
-  "slug": "linkedin"
+  "checked": "1970-01-01T00:00:00+00:00"
  },
  "LiveEO": {
   "ats": "personio",
-  "checked": "2026-12-25T11:58:31.597414+00:00",
+  "checked": "2026-12-25T18:38:31.861352+00:00",
   "pinned": true,
   "slug": "liveeo-gmbh"
  },
@@ -616,7 +617,7 @@
  },
  "Lovehoney Group": {
   "ats": "lever_eu",
-  "checked": "2026-12-25T11:58:31.597046+00:00",
+  "checked": "2026-12-25T18:38:31.861004+00:00",
   "pinned": true,
   "slug": "lovehoneygroup"
  },
@@ -632,6 +633,11 @@
   "ats": "workable",
   "checked": "2026-12-23T23:49:17.992568+00:00",
   "slug": "modifi"
+ },
+ "McMakler": {
+  "ats": "workable",
+  "checked": "2026-12-25T18:38:46.146313+00:00",
+  "slug": "mcmakler"
  },
  "Media Pioneer": {
   "checked": "2026-12-23T12:01:50.309580+00:00"
@@ -657,7 +663,7 @@
  },
  "Miro": {
   "ats": "greenhouse",
-  "checked": "2026-12-25T11:58:31.597115+00:00",
+  "checked": "2026-12-25T18:38:31.861076+00:00",
   "pinned": true,
   "slug": "realtimeboardglobal"
  },
@@ -676,13 +682,13 @@
  },
  "Moss": {
   "ats": "ashby",
-  "checked": "2026-12-25T11:58:31.597364+00:00",
+  "checked": "2026-12-25T18:38:31.861307+00:00",
   "pinned": true,
   "slug": "moss"
  },
  "N26": {
   "ats": "greenhouse",
-  "checked": "2026-12-25T11:58:31.597130+00:00",
+  "checked": "2026-12-25T18:38:31.861091+00:00",
   "pinned": true,
   "slug": "n26"
  },
@@ -716,9 +722,14 @@
  },
  "Nomos": {
   "ats": "ashby",
-  "checked": "2026-12-25T11:58:31.597368+00:00",
+  "checked": "2026-12-25T18:38:31.861311+00:00",
   "pinned": true,
   "slug": "nomos"
+ },
+ "Nosh": {
+  "ats": "workable",
+  "checked": "2026-12-25T18:38:33.682835+00:00",
+  "slug": "nosh"
  },
  "Novumstate": {
   "checked": "2026-12-23T19:15:05.445539+00:00"
@@ -728,7 +739,7 @@
  },
  "Noxtua": {
   "ats": "personio",
-  "checked": "2026-12-25T11:58:31.597418+00:00",
+  "checked": "2026-12-25T18:38:31.861356+00:00",
   "pinned": true,
   "slug": "noxtua"
  },
@@ -846,7 +857,7 @@
  },
  "Plato": {
   "ats": "personio",
-  "checked": "2026-12-25T11:58:31.597410+00:00",
+  "checked": "2026-12-25T18:38:31.861348+00:00",
   "pinned": true,
   "slug": "platoapp"
  },
@@ -863,7 +874,7 @@
  },
  "Prior Labs": {
   "ats": "ashby",
-  "checked": "2026-12-25T11:58:31.597385+00:00",
+  "checked": "2026-12-25T18:38:31.861322+00:00",
   "pinned": true,
   "slug": "prior-labs"
  },
@@ -874,7 +885,7 @@
  },
  "Qdrant": {
   "ats": "ashby",
-  "checked": "2026-12-25T11:58:31.597388+00:00",
+  "checked": "2026-12-25T18:38:31.861326+00:00",
   "pinned": true,
   "slug": "qdrant.tech"
  },
@@ -892,6 +903,9 @@
   "ats": "ashby",
   "checked": "2026-11-10T20:16:52.431885+00:00",
   "slug": "qorelo"
+ },
+ "REMATIQ": {
+  "checked": "2026-12-25T18:38:34.476558+00:00"
  },
  "Rain": {
   "checked": "2026-12-23T19:14:27.433132+00:00"
@@ -937,7 +951,7 @@
  },
  "SPREAD AI": {
   "ats": "personio",
-  "checked": "2026-12-25T11:58:31.597421+00:00",
+  "checked": "2026-12-25T18:38:31.861360+00:00",
   "pinned": true,
   "slug": "spread-gmbh"
  },
@@ -965,7 +979,7 @@
  },
  "Seven Education": {
   "ats": "personio",
-  "checked": "2026-12-25T11:58:31.597425+00:00",
+  "checked": "2026-12-25T18:38:31.861368+00:00",
   "pinned": true,
   "slug": "7education"
  },
@@ -977,7 +991,7 @@
  },
  "Smartly.io": {
   "ats": "greenhouse",
-  "checked": "2026-12-25T11:58:31.597204+00:00",
+  "checked": "2026-12-25T18:38:31.861166+00:00",
   "pinned": true,
   "slug": "smartlyio"
  },
@@ -1011,7 +1025,7 @@
  },
  "Spotify": {
   "ats": "lever",
-  "checked": "2026-12-25T11:58:31.597250+00:00",
+  "checked": "2026-12-25T18:38:31.861195+00:00",
   "pinned": true,
   "slug": "spotify"
  },
@@ -1033,7 +1047,7 @@
  },
  "Stripe": {
   "ats": "greenhouse",
-  "checked": "2026-12-25T11:58:31.597257+00:00",
+  "checked": "2026-12-25T18:38:31.861202+00:00",
   "pinned": true,
   "slug": "stripe"
  },
@@ -1135,7 +1149,7 @@
  },
  "VREY": {
   "ats": "ashby",
-  "checked": "2026-12-25T11:58:31.597392+00:00",
+  "checked": "2026-12-25T18:38:31.861330+00:00",
   "pinned": true,
   "slug": "VREY"
  },
@@ -1180,7 +1194,7 @@
  },
  "YGO": {
   "ats": "ashby",
-  "checked": "2026-12-25T11:58:31.597396+00:00",
+  "checked": "2026-12-25T18:38:31.861333+00:00",
   "pinned": true,
   "slug": "ygo"
  },
@@ -1372,13 +1386,17 @@
    "Pliant",
    "sennder",
    "Cellbricks Therapeutics",
+   "Dunetrace",
    "Fahrengold",
    "H.E.A.T. Energie-Software",
+   "McMakler",
+   "Nosh",
+   "REMATIQ",
    "Reonic",
    "Sky Spy Space",
    "Thermosphr"
   ],
-  "funded_checked": "2026-12-24T12:10:55.854377+00:00"
+  "funded_checked": "2026-12-25T18:38:31.855172+00:00"
  },
  "ankerkern": {
   "checked": "2026-12-23T12:01:32.675403+00:00"
@@ -1388,13 +1406,13 @@
  },
  "bunch": {
   "ats": "ashby",
-  "checked": "2026-12-25T11:58:31.597399+00:00",
+  "checked": "2026-12-25T18:38:31.861337+00:00",
   "pinned": true,
   "slug": "bunch"
  },
  "cargo.one": {
   "ats": "ashby",
-  "checked": "2026-12-25T11:58:31.597403+00:00",
+  "checked": "2026-12-25T18:38:31.861341+00:00",
   "pinned": true,
   "slug": "cargo-one"
  },
@@ -1427,7 +1445,7 @@
  },
  "heyData": {
   "ats": "teamtailor",
-  "checked": "2026-12-25T11:58:31.597436+00:00",
+  "checked": "2026-12-25T18:38:31.861380+00:00",
   "pinned": true,
   "slug": "heydata"
  },
@@ -1447,7 +1465,7 @@
  },
  "n8n": {
   "ats": "ashby",
-  "checked": "2026-12-25T11:58:31.597407+00:00",
+  "checked": "2026-12-25T18:38:31.861345+00:00",
   "pinned": true,
   "slug": "n8n"
  },

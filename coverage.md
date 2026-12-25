@@ -1,10 +1,10 @@
 # Coverage
 
-Updated 2026-12-25T11:58:36.532182+00:00
+Updated 2026-12-25T18:39:01.760540+00:00
 
-155 of 317 companies have a job feed the radar checks every run.
+156 of 321 companies have a job feed the radar checks every run.
 
-## No public feed found (162)
+## No public feed found (165)
 
 These need a pinned feed in companies.txt or are covered by Claude's daily check.
 
@@ -35,6 +35,7 @@ These need a pinned feed in companies.txt or are covered by Claude's daily check
 - Deutsche Sanierungsberatung
 - Diligent AI
 - Dr. Vivien Karl
+- Dunetrace
 - Elbic
 - Elephant Company
 - Elopage
@@ -81,6 +82,7 @@ These need a pinned feed in companies.txt or are covered by Claude's daily check
 - Level Nine
 - Lilium
 - Linearity
+- LinkedIn
 - Lookiero Outfittery Group
 - Lufthansa Innovation Hub
 - Media Pioneer
@@ -112,6 +114,7 @@ These need a pinned feed in companies.txt or are covered by Claude's daily check
 - Planetly
 - Pleo
 - Porelio
+- REMATIQ
 - Rain
 - Recare
 - Remi Health
