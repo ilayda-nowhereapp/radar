@@ -1,6 +1,6 @@
 # Coverage
 
-Updated 2026-12-26T20:44:29.366042+00:00
+Updated 2026-12-27T00:24:56.792937+00:00
 
 157 of 321 companies have a job feed the radar checks every run.
 
